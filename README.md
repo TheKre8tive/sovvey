@@ -89,7 +89,7 @@ AiKre8tive_Sovereign_Genesis/
 ---
 
 ## 🌐 Public Sovereign Access:
-- https://www.Kre8tiveCloud.Global
+- https://www.Kre8tive.Cloud
 
 ---
 
